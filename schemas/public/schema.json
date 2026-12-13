@@ -1,0 +1,9 @@
+{
+  "schema": "public",
+  "tables": [
+    "userers"
+  ],
+  "views": [],
+  "triggers": [],
+  "capturedAt": "2026-12-13T16:41:24.702Z"
+}

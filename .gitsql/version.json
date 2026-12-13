@@ -1,0 +1,6 @@
+{
+  "schemaVersion": "1.0.0",
+  "standard": "gitsql-repo-standard",
+  "sqlEngine": "GitSQL SQL Engine (PostgreSQL 16.4 compatible subset)",
+  "lastSerializedAt": "2026-12-13T16:41:24.711Z"
+}

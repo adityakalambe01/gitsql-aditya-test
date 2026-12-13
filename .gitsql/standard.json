@@ -1,0 +1,34 @@
+{
+  "standard": "gitsql-repo-standard",
+  "standardVersion": "1.0.0",
+  "databaseId": "db_aditya_test_e2fd05",
+  "databaseName": "aditya_test",
+  "repository": "adityakalambe01/gitsql-aditya-test",
+  "engine": "gitsql-github-native",
+  "importEligible": true,
+  "requiredFiles": [
+    ".gitsql/standard.json",
+    ".gitsql/config.json",
+    ".gitsql/database.json",
+    ".gitsql/version.json",
+    ".gitsql/metadata.json",
+    "schemas/public/schema.json",
+    "README.md",
+    "docs/tables.md",
+    "docs/relationships.md",
+    "history/queries.json",
+    "history/queries.md"
+  ],
+  "tables": [
+    {
+      "schema": "public",
+      "name": "userers",
+      "primaryKeys": [
+        "id"
+      ],
+      "foreignKeys": [],
+      "rowCount": 0
+    }
+  ],
+  "generatedAt": "2026-12-13T16:41:24.711Z"
+}

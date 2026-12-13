@@ -1,0 +1,9 @@
+{
+  "databaseId": "db_aditya_test_e2fd05",
+  "databaseName": "aditya_test",
+  "connectionId": "conn_adityatest_13344400edf5",
+  "connectionUrl": "gitsql://adityakalambe01:conn_adityatest_13344400edf5",
+  "repository": "adityakalambe01/gitsql-aditya-test",
+  "owner": "adityakalambe01",
+  "createdAt": "2026-12-13T16:41:24.711Z"
+}

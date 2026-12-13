@@ -1,0 +1,10 @@
+{
+  "engine": "gitsql-github-native",
+  "standard": "gitsql-repo-standard",
+  "formatVersion": "1.0.0",
+  "storageProvider": "github",
+  "chunkSizeRows": 250,
+  "isolationMode": "dedicated-repository",
+  "visibility": "public",
+  "secretsPolicy": "strict-no-secrets-in-git"
+}

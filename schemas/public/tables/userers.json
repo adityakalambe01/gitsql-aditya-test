@@ -1,0 +1,35 @@
+{
+  "schema": "public",
+  "name": "userers",
+  "rowCount": 0,
+  "columns": [
+    {
+      "name": "id",
+      "dataType": "serial",
+      "nullable": false,
+      "defaultValue": null,
+      "isPrimaryKey": true,
+      "isUnique": false,
+      "isAutoIncrement": true,
+      "foreignKey": null
+    },
+    {
+      "name": "name",
+      "dataType": "varchar(120)",
+      "nullable": false,
+      "defaultValue": null,
+      "isPrimaryKey": false,
+      "isUnique": false,
+      "foreignKey": null
+    },
+    {
+      "name": "created_at",
+      "dataType": "timestamptz",
+      "nullable": false,
+      "defaultValue": "NOW()",
+      "isPrimaryKey": false,
+      "isUnique": false,
+      "foreignKey": null
+    }
+  ]
+}

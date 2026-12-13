@@ -1,0 +1,51 @@
+{
+  "databaseName": "aditya_test",
+  "engine": "GitSQL 1.0 (PostgreSQL-Compatible, Git-Backed)",
+  "formatVersion": "1.0.0",
+  "schemas": [
+    "public"
+  ],
+  "tables": {
+    "public.userers": {
+      "schema": "public",
+      "name": "userers",
+      "columns": [
+        {
+          "name": "id",
+          "dataType": "serial",
+          "nullable": false,
+          "defaultValue": null,
+          "isPrimaryKey": true,
+          "isUnique": false,
+          "isAutoIncrement": true,
+          "foreignKey": null
+        },
+        {
+          "name": "name",
+          "dataType": "varchar(120)",
+          "nullable": false,
+          "defaultValue": null,
+          "isPrimaryKey": false,
+          "isUnique": false,
+          "foreignKey": null
+        },
+        {
+          "name": "created_at",
+          "dataType": "timestamptz",
+          "nullable": false,
+          "defaultValue": "NOW()",
+          "isPrimaryKey": false,
+          "isUnique": false,
+          "foreignKey": null
+        }
+      ],
+      "indexes": [],
+      "sequences": {},
+      "constraints": []
+    }
+  },
+  "views": {},
+  "triggers": [],
+  "grants": [],
+  "updatedAt": "2026-12-13T16:41:24.693Z"
+}
